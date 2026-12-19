@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Новогодняя открытка для преподавателя алгебры Комаровой Елены Анатольевны">
+  <title>С Новым годом! — открытка для преподавателя алгебры</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="math-bg" aria-hidden="true">
+    <div class="formulas">
+      <span>a² + b² = c²</span>
+      <span>(a + b)² = a² + 2ab + b²</span>
+      <span>a² − b² = (a − b)(a + b)</span>
+      <span>ax² + bx + c = 0</span>
+      <span>x<sub>1,2</sub> = (−b ± √D) / 2a</span>
+      <span>D = b² − 4ac</span>
+      <span>log<sub>a</sub>(xy) = log<sub>a</sub>x + log<sub>a</sub>y</span>
+      <span>∫ x<sup>n</sup> dx = x<sup>n+1</sup> / (n + 1) + C</span>
+      <span>lim<sub>x→0</sub> sin x / x = 1</span>
+      <span>y = kx + b</span>
+    </div>
+
+    <div class="math-right">
+      <span>log<sub>a</sub> x = ln x / ln a</span>
+      <span>lim<sub>x→∞</sub> (1 + 1/x)<sup>x</sup> = e</span>
+      <span>∫<sub>0</sub><sup>π</sup> sin x dx = 2</span>
+      <span>sin²α + cos²α = 1</span>
+      <span>e<sup>iπ</sup> + 1 = 0</span>
+      <div class="system">
+        <span class="brace">{</span>
+        <span class="system-lines"><span>x + y = 5</span><span>x − y = 1</span></span>
+      </div>
+      <div class="matrix-wrap">
+        <span>A =</span>
+        <span class="matrix-bracket">[</span>
+        <span class="matrix-grid"><span>a</span><span>b</span><span>c</span><span>d</span></span>
+        <span class="matrix-bracket">]</span>
+      </div>
+    </div>
+
+    <svg class="math-graphs" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g class="graph graph-parabola" transform="translate(930 120)">
+        <line x1="0" y1="300" x2="420" y2="300" />
+        <line x1="210" y1="0" x2="210" y2="360" />
+        <path d="M 30 300 Q 210 -60 390 300" />
+        <text x="395" y="292">x</text>
+        <text x="218" y="18">y</text>
+        <text x="330" y="80">y = x²</text>
+      </g>
+      <g class="graph graph-sine" transform="translate(18 800) scale(0.62)">
+        <line x1="0" y1="60" x2="220" y2="60" />
+        <line x1="110" y1="0" x2="110" y2="120" />
+        <path d="M 0 60 C 20 10, 40 10, 55 60 S 90 110, 110 60 S 145 10, 165 60 S 200 110, 220 60" />
+        <text x="224" y="64">x</text>
+        <text x="116" y="14">y</text>
+        <text x="150" y="100">y = sin x</text>
+      </g>
+      <g class="graph graph-hyperbola" transform="translate(18 78) scale(0.72)">
+        <line x1="0" y1="70" x2="180" y2="70" />
+        <line x1="90" y1="0" x2="90" y2="140" />
+        <path d="M 100 10 C 110 40, 120 55, 170 62" />
+        <path d="M 80 130 C 70 100, 60 85, 10 78" />
+        <text x="184" y="74">x</text>
+        <text x="96" y="14">y</text>
+        <text x="120" y="120">y = 1/x</text>
+      </g>
+    </svg>
+  </div>
+
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="watermark" aria-hidden="true">∑</div>
+
+  <header class="topbar">
+    <span>2027</span>
+    <span>Новый год</span>
+  </header>
+
+  <main class="hero">
+    <div class="hero-text">
+      <p class="kicker">Поздравление с Новым годом</p>
+      <h1><span class="line">С Новым</span><span class="line"><em>годом!</em></span></h1>
+      <p class="subtitle">Пусть всё хорошее сложится</p>
+      <p class="lead">Пусть новый год станет временем ярких открытий, верных решений и добрых встреч. Желаем крепкого здоровья, душевного тепла, вдохновения и благодарных учеников.</p>
+      <p class="wish">Пусть удача будет вашей константой, а радость — бесконечной величиной!</p>
+      <div class="controls">
+        <button type="button" class="control" id="lightsBtn" aria-pressed="false">
+          <span class="control-dot" aria-hidden="true"></span>
+          <span class="control-label">Зажечь свет</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="signature">
+    <span>Открытка для преподавателя алгебры</span><br>
+    <strong>Комаровой Елены Анатольевны</strong>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
